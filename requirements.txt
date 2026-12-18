@@ -3,3 +3,4 @@ zstandard
 numpy
 pandas
 matplotlib
+scikit-learn
