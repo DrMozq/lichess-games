@@ -1,0 +1,150 @@
+feature,weight
+opening_fam_King's Pawn,2.964688
+opening_fam_Unknown,-1.142676
+eco_letter_?,-1.142676
+elo_diff,0.906915
+opening_fam_Kadas Opening,-0.361151
+opening_fam_Danish Gambit,0.319081
+opening_fam_Danish Gambit Accepted,0.309027
+opening_fam_Richter-Veresov Attack,-0.305846
+eco_letter_B,0.290318
+opening_fam_Clemenz Opening,-0.286457
+eco_letter_E,0.246707
+opening_fam_King's Pawn Opening,-0.241725
+opening_fam_Queen's Pawn,0.239495
+opening_fam_Queen's Gambit,0.236117
+opening_fam_Barnes Defense,0.224152
+opening_fam_Sicilian Defense,-0.211451
+opening_fam_Caro-Kann Defense,-0.209722
+opening_fam_Lasker Simul Special,-0.208267
+opening_fam_Lion Defense,-0.206946
+opening_fam_Gunderam Defense,0.205701
+opening_fam_Robatsch (Modern) Defense,-0.196834
+eco_letter_D,0.190959
+opening_fam_Gedult's Opening,-0.190581
+opening_fam_Mikenas Defense,0.172596
+opening_fam_Pirc Defense,-0.171568
+opening_fam_Alekhine Defense,-0.170048
+eco_letter_C,0.169703
+opening_fam_Queen's Gambit Accepted,0.165867
+opening_fam_King's Indian Defense,-0.164257
+opening_fam_Owen Defense,-0.161464
+opening_fam_Catalan Opening,0.154607
+opening_fam_Giuoco Piano,-0.149232
+opening_fam_Goldsmith Defense,0.148075
+eco_letter_A,0.144755
+opening_fam_Nimzo-Indian Defense,-0.143718
+opening_fam_Guatemala Defense,0.142641
+opening_fam_Scandinavian Defense,-0.140698
+opening_fam_King's Knight Opening,0.137626
+opening_fam_Barnes Opening,-0.137040
+opening_fam_Portuguese Opening,-0.136444
+opening_fam_King's Gambit Accepted,0.134430
+opening_fam_Nimzowitsch Defense,-0.130036
+opening_fam_Queen's Gambit Refused,0.130000
+opening_fam_Russian Game,0.129654
+opening_fam_Indian Game,-0.125306
+opening_fam_Van't Kruijs Opening,-0.122291
+opening_fam_Pterodactyl Defense,-0.112970
+opening_fam_Gruenfeld Defense,-0.112900
+opening_fam_Franco-Benoni Defense,0.111798
+opening_fam_King's Gambit,0.109265
+opening_fam_Blackmar-Diemer Gambit Declined,0.103093
+opening_fam_Czech Defense,-0.101710
+opening_fam_Amar Opening,-0.100851
+opening_fam_Ware Opening,-0.099579
+year_2012,0.098833
+opening_fam_Duras Gambit,-0.097852
+opening_fam_Blumenfeld Countergambit,0.095199
+opening_fam_Amazon Attack,-0.095143
+opening_fam_Englund Gambit Complex Declined,-0.091878
+speed_classified_unknown,-0.091256
+opening_fam_Blackmar-Diemer Gambit,-0.090728
+opening_fam_Modern Defense,-0.090354
+opening_fam_Trompowsky Attack,-0.089634
+opening_fam_Danish Gambit Declined,-0.088391
+opening_fam_Ponziani Opening,0.087147
+opening_fam_Torre Attack,-0.087141
+opening_fam_Petrov,0.083970
+opening_fam_Canard Opening,-0.083927
+opening_fam_Kangaroo Defense,0.083786
+opening_fam_Tarrasch Defense,0.083348
+opening_fam_Philidor Defense,0.080425
+opening_fam_Nimzowitsch-Larsen Attack,-0.077423
+opening_fam_Bishop's Opening,0.074925
+opening_fam_Horwitz Defense,0.073729
+opening_fam_Anderssen Opening,0.072180
+opening_fam_Saragossa Opening,-0.071272
+opening_fam_French Defense,-0.069460
+opening_fam_Carr Defense,0.067039
+opening_fam_Four Knights Game,-0.066358
+opening_fam_Rare,0.066174
+opening_fam_Petrov's Defense,-0.062510
+opening_fam_Queen's Indian Accelerated,0.061020
+opening_fam_Bird Opening,0.060565
+opening_fam_Mieses Opening,-0.059548
+opening_fam_King's Pawn Game,-0.058617
+opening_fam_Neo-Gruenfeld Defense,-0.057703
+year_2017,-0.057515
+opening_fam_Old Benoni Defense,-0.057197
+opening_fam_Benko Gambit,-0.056926
+opening_fam_Old Indian Defense,0.056825
+year_2015,-0.054825
+opening_fam_Ware Defense,0.052981
+opening_fam_Scotch Game,0.050531
+opening_fam_Three Knights Opening,-0.050486
+opening_fam_Borg Defense,-0.049554
+opening_fam_Bogo-Indian Defense,0.048501
+opening_fam_Queen's Pawn Opening,-0.044615
+opening_fam_East Indian Defense,0.044065
+opening_fam_Grob Opening,-0.043230
+opening_fam_King's Indian Attack,0.042580
+opening_fam_Latvian Gambit,-0.041457
+year_2016,-0.040377
+opening_fam_Englund Gambit Complex,-0.039773
+opening_fam_English Opening,0.039453
+speed_classified_bullet,0.038231
+opening_fam_Colle System,-0.037949
+opening_fam_Englund Gambit,-0.036215
+opening_fam_Vienna Game,0.035027
+opening_fam_Wade Defense,-0.032982
+opening_fam_Nimzo-Larsen Attack,0.032868
+opening_fam_Zukertort Opening,0.031322
+opening_fam_Center Game,-0.031319
+opening_fam_English Defense,0.030609
+opening_fam_Latvian Gambit Accepted,-0.029236
+opening_fam_Slav Defense,-0.027820
+opening_fam_Van Geet Opening,-0.027614
+speed_classified_classical,-0.026753
+opening_fam_Yusupov-Rubinstein System,0.024641
+opening_fam_Englund Gambit Declined,0.024551
+opening_fam_Benoni Defense,-0.024417
+opening_fam_Benko Gambit Accepted,0.024275
+year_2014,-0.023711
+opening_fam_Elephant Gambit,0.023499
+opening_fam_Semi-Slav Defense,0.023242
+opening_fam_Ruy Lopez,0.022970
+opening_fam_Semi-Bononi,0.022902
+year_2013,-0.022640
+opening_fam_Old Indian,-0.022033
+opening_fam_St. George Defense,-0.021192
+speed_classified_rapid,-0.020454
+opening_fam_Queen's Pawn Game,-0.020445
+opening_fam_Slav Indian,-0.020106
+opening_fam_London System,0.018970
+opening_fam_Creepy Crawly Formation,-0.015546
+opening_fam_Budapest Defense,0.014246
+elo_mean,-0.013838
+opening_fam_Rat Defense,-0.013012
+opening_fam_Mexican Defense,0.011498
+opening_fam_Polish Opening,-0.011303
+opening_fam_Reti Opening,0.010867
+opening_fam_Italian Game,0.010181
+opening_fam_Polish Defense,0.005430
+opening_fam_King's Gambit Declined,0.004004
+opening_fam_Hungarian Opening,0.001245
+opening_fam_Paleface Attack,-0.001106
+opening_fam_Queen's Gambit Declined,0.000944
+opening_fam_Dutch Defense,-0.000562
+opening_fam_Queen's Indian Defense,-0.000081
+speed_classified_blitz,-0.000002

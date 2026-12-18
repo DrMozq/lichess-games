@@ -1,0 +1,36 @@
+{
+  "inputs": [
+    {
+      "name": "games_sample.csv",
+      "bytes": 188911640
+    }
+  ],
+  "parameters": {
+    "test_size": 0.2,
+    "seed": 42,
+    "min_opening_freq": 100
+  },
+  "extra": {
+    "n_total_raw": 921332,
+    "n_removed_incomplete": 34,
+    "n_removed_missing_rating": 241,
+    "n_after_clean": 921057,
+    "n_train": 736845,
+    "n_test": 184212,
+    "n_opening_families_before": 164,
+    "n_opening_families_after": 130,
+    "n_rare_train": 1026,
+    "n_rare_test": 240,
+    "metrics": {
+      "log_loss": 0.6222692009276605,
+      "brier_score": 0.21649609686917273,
+      "accuracy": 0.6464616854493735
+    }
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  },
+  "built_at": "2026-12-18T02:05:15+00:00"
+}
